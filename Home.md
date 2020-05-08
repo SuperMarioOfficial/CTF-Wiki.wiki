@@ -7,6 +7,7 @@ Welcome to the CTF-Wiki wiki!
 |Defend the web|https://defendtheweb.net/|Various ctf challenges|
 |bWAPP |https://www.mmebvba.com/sites/bwapp/download.htm| custom Linux virtual machine pre-installed with bWAPP.bee-box gives you several ways to hack and deface the bWAPP website.|
 |Hack the box|https://www.hackthebox.eu||
+|Websploit|https://websploit.h4cker.org/||
 
 ### Guides to CTF 
 |Title|Link|Description|
@@ -15,4 +16,3 @@ Welcome to the CTF-Wiki wiki!
 |OpenToAllCTF Tips |https://github.com/OpenToAllCTF/Tips|Useful tips by OTA CTF members. PRs welcome!|
 |ctf101|https://ctf101.org/|In this guide/wiki/handbook you'll learn the techniques, thought processes, and methodologies you need to succeed in Capture the Flag competitions.|
 |Trail of bits|https://trailofbits.github.io/ctf|Walkthroughs and details on past CTF challenges Guidance to help you design and create your own toolkits Case studies of attacker behavior, both in the real world and in past CTF competitions|
-|Websploit|https://websploit.h4cker.org/||
